@@ -1,0 +1,19 @@
+# Maven build output
+target/
+
+# IDE & editor files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS & log files
+.DS_Store
+Thumbs.db
+*.log
+
+# Local environment files
+.env
+.env.*
